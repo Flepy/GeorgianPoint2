@@ -24,29 +24,41 @@
     "title": "Bizim menyu",
     "subtitle": "Ənənəvi reseptlər və ən yaxşı inqrediyentlərlə hazırlanmış orijinal Gürcü dadlarını kəşf edin",
     "categories": {
-      "mainDishes": {
-        "title": "Əsas yeməklər",
-        "description": "Xaçapuri, xinkali və mtsvadi daxil olmaqla ənənəvi Gürcü əsas yeməkləri"
+      "salads": {
+        "title": "Salatlar",
+        "description": "Orijinal Gürcü inqrediyentləri ilə təzə salatlar"
       },
-      "soupsStarters": {
-        "title": "Şorbalar və qəlyanaltılar",
-        "description": "Gürcü yeməkhana təcrübənizi başlamaq üçün doyurucu şorbalar və qəlyanaltılar"
+      "soups": {
+        "title": "Şorbalar",
+        "description": "Orijinal reseptlərlə hazırlanmış ənənəvi Gürcü şorbaları"
       },
-      "grilledSpecialties": {
-        "title": "Qızardılmış xüsusiyyətlər",
-        "description": "Orijinal Gürcü ədviyyatları ilə mükəmməl şəkildə qızardılmış ətlər və tərəvəzlər"
+      "hot-dishes": {
+        "title": "İsti yeməklər",
+        "description": "Ənənəvi üsullarla hazırlanmış orijinal Gürcü isti yeməkləri"
       },
-      "saladsSides": {
-        "title": "Salatlar və garniturlər",
-        "description": "Gürcü otları ilə təzə salatlar və ənənəvi garniturlər"
+      "khinkali": {
+        "title": "Xinkali",
+        "description": "Ədviyyatlı ətlə doldurulmuş ənənəvi Gürcü pelmeni"
+      },
+      "khachapuri": {
+        "title": "Xaçapuri",
+        "description": "Müxtəlif regional üslublarda pendirli Gürcü çörəyi"
+      },
+      "kebabs": {
+        "title": "Kabablar",
+        "description": "Açıq odda hazırlanmış qızardılmış ət xüsusiyyətləri"
       },
       "beverages": {
-        "title": "İçkilər",
-        "description": "Gürcü şərabları, ənənəvi içkilər və sərinləşdirici içkilər"
+        "title": "Təravətləndirici içkilər",
+        "description": "Alkoqolsuz içkilər, şirələr və ənənəvi Gürcü limonadları"
       },
-      "desserts": {
-        "title": "Desertlər",
-        "description": "Yeməyinizi başa çatdırmaq üçün ənənəvi Gürcü şirniyyatları və desertləri"
+      "cocktails": {
+        "title": "Kokteyllər",
+        "description": "Hər zövqə uyğun klassik və xüsusi kokteyllər"
+      },
+      "coffee": {
+        "title": "İsti içkilər",
+        "description": "Təzə qəhvə, çay və isti içkilər"
       }
     },
     "viewItems": "Yeməklərə baxın",

@@ -24,29 +24,41 @@
     "title": "Our Menu",
     "subtitle": "Discover authentic Georgian flavors crafted with traditional recipes and the finest ingredients",
     "categories": {
-      "mainDishes": {
-        "title": "Main Dishes",
-        "description": "Traditional Georgian main courses including khachapuri, khinkali, and mtsvadi"
+      "salads": {
+        "title": "Salads",
+        "description": "Fresh salads with authentic Georgian ingredients and dressings"
       },
-      "soupsStarters": {
-        "title": "Soups & Starters",
-        "description": "Hearty soups and appetizers to begin your Georgian dining experience"
+      "soups": {
+        "title": "Soups",
+        "description": "Traditional Georgian soups prepared with authentic recipes"
       },
-      "grilledSpecialties": {
-        "title": "Grilled Specialties",
-        "description": "Perfectly grilled meats and vegetables with authentic Georgian spices"
+      "hot-dishes": {
+        "title": "Hot Dishes",
+        "description": "Authentic Georgian hot dishes prepared with traditional methods"
       },
-      "saladsSides": {
-        "title": "Salads & Sides",
-        "description": "Fresh salads and traditional side dishes with Georgian herbs"
+      "khinkali": {
+        "title": "Khinkali",
+        "description": "Traditional Georgian dumplings filled with seasoned meat"
+      },
+      "khachapuri": {
+        "title": "Khachapuri",
+        "description": "Georgian cheese-filled bread in various regional styles"
+      },
+      "kebabs": {
+        "title": "Kebabs",
+        "description": "Grilled meat specialties prepared on open fire"
       },
       "beverages": {
-        "title": "Beverages",
-        "description": "Georgian wines, traditional drinks, and refreshing beverages"
+        "title": "Refreshing Drinks",
+        "description": "Soft drinks, juices, and traditional Georgian lemonades"
       },
-      "desserts": {
-        "title": "Desserts",
-        "description": "Traditional Georgian sweets and desserts to complete your meal"
+      "cocktails": {
+        "title": "Cocktails",
+        "description": "Classic and signature cocktails for all tastes"
+      },
+      "coffee": {
+        "title": "Hot Drinks",
+        "description": "Fresh coffee, tea, and hot beverages"
       }
     },
     "viewItems": "View Items",

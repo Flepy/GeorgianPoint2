@@ -2,14 +2,18 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone, ArrowRight, ChevronDown } from "lucide-react";
-import { menuData } from "@/data/menuData";
+import { menuCategories } from "@/data/menuData";
 
 export default function Menu() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [expandedCategory, setExpandedCategory] = useState<string | null>(null);
 
   const toggleCategory = (categoryId: string) => {
     setExpandedCategory(expandedCategory === categoryId ? null : categoryId);
+  };
+
+  const getCurrentLanguage = () => {
+    return i18n.language as 'en' | 'ru' | 'az';
   };
 
   return (
@@ -34,7 +38,7 @@ export default function Menu() {
 
           {/* Menu Categories */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {menuData.map((category, index) => (
+            {menuCategories.map((category, index) => (
               <motion.div
                 key={category.id}
                 initial={{ opacity: 0, y: 30 }}
@@ -45,12 +49,12 @@ export default function Menu() {
               >
                 <img
                   src={category.image}
-                  alt={t(`menu.categories.${category.id}.title`)}
+                  alt={category.name[getCurrentLanguage()]}
                   className="w-full h-48 object-cover"
                 />
                 <div className="p-6">
                   <h3 className="font-playfair text-2xl font-bold text-gold mb-3">
-                    {t(`menu.categories.${category.id}.title`)}
+                    {category.name[getCurrentLanguage()]}
                   </h3>
                   <p className="text-cream/80 mb-4">
                     {t(`menu.categories.${category.id}.description`)}
@@ -82,7 +86,7 @@ export default function Menu() {
                         <div className="space-y-3">
                           {category.items.map((item, itemIndex) => (
                             <motion.div
-                              key={itemIndex}
+                              key={item.id}
                               initial={{ opacity: 0, x: -20 }}
                               animate={{ opacity: 1, x: 0 }}
                               transition={{ delay: itemIndex * 0.1 }}
@@ -90,14 +94,14 @@ export default function Menu() {
                             >
                               <div className="flex-1">
                                 <h4 className="font-medium text-cream">
-                                  {item.name}
+                                  {item.name[getCurrentLanguage()]}
                                 </h4>
                                 <p className="text-sm text-cream/70">
-                                  {item.description}
+                                  {item.description[getCurrentLanguage()]}
                                 </p>
                               </div>
                               <span className="text-gold font-medium ml-4">
-                                {item.price}
+                                {item.price} AZN
                               </span>
                             </motion.div>
                           ))}
