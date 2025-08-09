@@ -35,13 +35,13 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/menu" data-testid="button-view-menu">
-                <motion.a
+                <motion.span
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   className="bg-burgundy hover:bg-burgundy/80 text-cream px-8 py-4 rounded-lg text-lg font-medium transition-colors duration-200 cursor-pointer inline-block"
                 >
                   {t("hero.viewMenu")}
-                </motion.a>
+                </motion.span>
               </Link>
               <motion.a
                 whileHover={{ scale: 1.05 }}
@@ -104,12 +104,12 @@ export default function Home() {
 
               <div className="mt-8">
                 <Link href="/about" data-testid="button-learn-more">
-                  <motion.a
+                  <motion.span
                     whileHover={{ scale: 1.05 }}
                     className="bg-burgundy hover:bg-burgundy/80 text-cream px-6 py-3 rounded-lg font-medium transition-colors duration-200 cursor-pointer inline-block"
                   >
                     Learn More
-                  </motion.a>
+                  </motion.span>
                 </Link>
               </div>
             </motion.div>

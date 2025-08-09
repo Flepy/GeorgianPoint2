@@ -70,12 +70,12 @@ export default function Footer() {
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} data-testid={`footer-link-${link.label.toLowerCase()}`}>
-                    <motion.a
+                    <motion.span
                       whileHover={{ x: 5 }}
                       className="text-cream/80 hover:text-gold transition-colors cursor-pointer"
                     >
                       {link.label}
-                    </motion.a>
+                    </motion.span>
                   </Link>
                 </li>
               ))}

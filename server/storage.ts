@@ -77,6 +77,7 @@ export class MemStorage implements IStorage {
     const item: MenuItem = { 
       ...insertItem, 
       id,
+      image: insertItem.image ?? null,
       createdAt: new Date()
     };
     this.menuItems.set(id, item);
@@ -93,6 +94,7 @@ export class MemStorage implements IStorage {
     const item: GalleryItem = { 
       ...insertItem, 
       id,
+      description: insertItem.description ?? null,
       createdAt: new Date()
     };
     this.galleryItems.set(id, item);
@@ -109,6 +111,7 @@ export class MemStorage implements IStorage {
     const request: ContactRequest = { 
       ...insertRequest, 
       id,
+      phone: insertRequest.phone ?? null,
       createdAt: new Date()
     };
     this.contactRequests.set(id, request);

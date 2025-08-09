@@ -62,7 +62,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center space-x-8">
             {navLinks.map((link) => (
               <Link key={link.href} href={link.href} data-testid={`link-${link.label.toLowerCase()}`}>
-                <motion.a
+                <motion.span
                   whileHover={{ scale: 1.1 }}
                   className={`transition-colors duration-200 cursor-pointer ${
                     location === link.href
@@ -71,7 +71,7 @@ export default function Navbar() {
                   }`}
                 >
                   {link.label}
-                </motion.a>
+                </motion.span>
               </Link>
             ))}
           </div>
@@ -107,7 +107,7 @@ export default function Navbar() {
               <div className="bg-charcoal/95 rounded-lg p-4 space-y-3">
                 {navLinks.map((link) => (
                   <Link key={link.href} href={link.href} data-testid={`mobile-link-${link.label.toLowerCase()}`}>
-                    <motion.a
+                    <motion.span
                       whileHover={{ x: 5 }}
                       onClick={() => setIsMobileMenuOpen(false)}
                       className={`block transition-colors cursor-pointer ${
@@ -117,7 +117,7 @@ export default function Navbar() {
                       }`}
                     >
                       {link.label}
-                    </motion.a>
+                    </motion.span>
                   </Link>
                 ))}
               </div>
