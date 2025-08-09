@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "home": "Ana səhifə",
+    "about": "Haqqımızda",
+    "menu": "Menyu",
+    "gallery": "Qalereya",
+    "contact": "Əlaqə",
+    "tagline": "Orijinal Gürcü Mətbəxi"
+  },
+  "hero": {
+    "title": "Georgian Point-ə xoş gəlmisiniz",
+    "subtitle": "Bakının mərkəzində Gürcüstanın orijinal dadlarını yaşayın",
+    "viewMenu": "Menyuya baxın",
+    "callToOrder": "Sifariş üçün zəng edin"
+  },
+  "about": {
+    "title": "Bizim hekayətimiz",
+    "description1": "Georgian Point Gürcüstanın zəngin kulinariya ənənələrini Bakı, Azərbaycan şəhərinə gətirir. Bizim restoran Gürcü qonaqpərvərliyinin bayramıdır, burada hər yemək orijinal inqrediyentlər və nəsildən-nəsilə ötürülən ənənəvi bişirmə üsulları ilə hazırlanır.",
+    "description2": "Bizim imza xaçapurimizdən mükəmməl şəkildə qızardılmış mtsvadimiızə qədər, hər yeməyin Gürcü mədəniyyəti və sənətkarlığı haqqında öz hekayəsi var. Biz unudulmaz yeməkhana təcrübəsi təmin edərkən ev kimi hiss olunan atmosfer yaratmaqla fəxr edirik.",
+    "yearsExperience": "İl təcrübə",
+    "authenticDishes": "Orijinal yemək"
+  },
+  "menu": {
+    "title": "Bizim menyu",
+    "subtitle": "Ənənəvi reseptlər və ən yaxşı inqrediyentlərlə hazırlanmış orijinal Gürcü dadlarını kəşf edin",
+    "categories": {
+      "mainDishes": {
+        "title": "Əsas yeməklər",
+        "description": "Xaçapuri, xinkali və mtsvadi daxil olmaqla ənənəvi Gürcü əsas yeməkləri"
+      },
+      "soupsStarters": {
+        "title": "Şorbalar və qəlyanaltılar",
+        "description": "Gürcü yeməkhana təcrübənizi başlamaq üçün doyurucu şorbalar və qəlyanaltılar"
+      },
+      "grilledSpecialties": {
+        "title": "Qızardılmış xüsusiyyətlər",
+        "description": "Orijinal Gürcü ədviyyatları ilə mükəmməl şəkildə qızardılmış ətlər və tərəvəzlər"
+      },
+      "saladsSides": {
+        "title": "Salatlar və garniturlər",
+        "description": "Gürcü otları ilə təzə salatlar və ənənəvi garniturlər"
+      },
+      "beverages": {
+        "title": "İçkilər",
+        "description": "Gürcü şərabları, ənənəvi içkilər və sərinləşdirici içkilər"
+      },
+      "desserts": {
+        "title": "Desertlər",
+        "description": "Yeməyinizi başa çatdırmaq üçün ənənəvi Gürcü şirniyyatları və desertləri"
+      }
+    },
+    "viewItems": "Yeməklərə baxın",
+    "callToOrder": "Sifariş üçün zəng edin"
+  },
+  "gallery": {
+    "title": "Qalereya",
+    "subtitle": "Bizim restoran atmosferi və orijinal Gürcü mətbəxinə nəzər"
+  },
+  "contact": {
+    "title": "Bizi ziyarət edin",
+    "subtitle": "Bakının mərkəzində orijinal Gürcü qonaqpərvərliyini yaşayın",
+    "contactInfo": "Əlaqə məlumatları",
+    "address": "Ünvan",
+    "addressText": "Nizami küçəsi, Bakı, Azərbaycan\nİçərişəhər yaxınlığında",
+    "phone": "Telefon",
+    "phoneNumber": "+994 XX XXX XXXX",
+    "hours": "İş saatları",
+    "hoursWeekday": "Bazar ertəsi - Cümə axşamı: 11:00 - 23:00",
+    "hoursWeekend": "Cümə - Bazar: 11:00 - 00:00",
+    "email": "E-poçt",
+    "emailAddress": "info@georgianpoint.az",
+    "callToOrder": "Sifariş üçün zəng edin",
+    "mapPlaceholder": "İnteraktiv xəritə",
+    "mapComingSoon": "Xəritə inteqrasiyası tezliklə"
+  },
+  "footer": {
+    "tagline": "Orijinal Gürcü Mətbəxi",
+    "description": "Ənənəvi reseptlər və səmimi qonaqpərvərlik ilə Gürcüstanın orijinal dadını Bakıya gətiririk.",
+    "quickLinks": "Sürətli bağlantılar",
+    "contactInfo": "Əlaqə məlumatları",
+    "copyright": "© 2025 Georgian Point. Bütün hüquqlar qorunur. | Bakı, Azərbaycanda orijinal Gürcü mətbəxi"
+  }
+}

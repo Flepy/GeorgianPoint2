@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "tagline": "Authentic Georgian Cuisine"
+  },
+  "hero": {
+    "title": "Welcome to Georgian Point",
+    "subtitle": "Experience the authentic flavors of Georgia in the heart of Baku",
+    "viewMenu": "View Our Menu",
+    "callToOrder": "Call to Order"
+  },
+  "about": {
+    "title": "Our Story",
+    "description1": "Georgian Point brings the rich culinary traditions of Georgia to Baku, Azerbaijan. Our restaurant is a celebration of Georgian hospitality, where every meal is prepared with authentic ingredients and traditional cooking methods passed down through generations.",
+    "description2": "From our signature khachapuri to perfectly grilled mtsvadi, every dish tells a story of Georgian culture and craftsmanship. We pride ourselves on creating an atmosphere that feels like home while delivering an unforgettable dining experience.",
+    "yearsExperience": "Years Experience",
+    "authenticDishes": "Authentic Dishes"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Discover authentic Georgian flavors crafted with traditional recipes and the finest ingredients",
+    "categories": {
+      "mainDishes": {
+        "title": "Main Dishes",
+        "description": "Traditional Georgian main courses including khachapuri, khinkali, and mtsvadi"
+      },
+      "soupsStarters": {
+        "title": "Soups & Starters",
+        "description": "Hearty soups and appetizers to begin your Georgian dining experience"
+      },
+      "grilledSpecialties": {
+        "title": "Grilled Specialties",
+        "description": "Perfectly grilled meats and vegetables with authentic Georgian spices"
+      },
+      "saladsSides": {
+        "title": "Salads & Sides",
+        "description": "Fresh salads and traditional side dishes with Georgian herbs"
+      },
+      "beverages": {
+        "title": "Beverages",
+        "description": "Georgian wines, traditional drinks, and refreshing beverages"
+      },
+      "desserts": {
+        "title": "Desserts",
+        "description": "Traditional Georgian sweets and desserts to complete your meal"
+      }
+    },
+    "viewItems": "View Items",
+    "callToOrder": "Call to Order"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "A glimpse into our restaurant atmosphere and authentic Georgian cuisine"
+  },
+  "contact": {
+    "title": "Visit Us",
+    "subtitle": "Experience authentic Georgian hospitality in the heart of Baku",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "addressText": "Nizami Street, Baku, Azerbaijan\nNear Old City",
+    "phone": "Phone",
+    "phoneNumber": "+994 XX XXX XXXX",
+    "hours": "Hours",
+    "hoursWeekday": "Monday - Thursday: 11:00 AM - 11:00 PM",
+    "hoursWeekend": "Friday - Sunday: 11:00 AM - 12:00 AM",
+    "email": "Email",
+    "emailAddress": "info@georgianpoint.az",
+    "callToOrder": "Call to Order",
+    "mapPlaceholder": "Interactive Map",
+    "mapComingSoon": "Map integration coming soon"
+  },
+  "footer": {
+    "tagline": "Authentic Georgian Cuisine",
+    "description": "Bringing the authentic taste of Georgia to Baku with traditional recipes and warm hospitality.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "copyright": "© 2025 Georgian Point. All rights reserved. | Authentic Georgian cuisine in Baku, Azerbaijan"
+  }
+}
